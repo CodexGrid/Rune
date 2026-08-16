@@ -36,3 +36,6 @@ models/
 .DS_Store
 result
 result-*
+
+# Local UI preview mockup (not the real plugin)
+mockup/

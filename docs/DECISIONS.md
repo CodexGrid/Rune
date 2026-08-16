@@ -95,6 +95,17 @@ game on a shared APU.
 **Consequences.** (+) Protects the game's frame budget and battery. (−) Far less
 visual spectacle than the desktop orb — an intentional trade.
 
+**Implementation (2026-08-15):** **Canvas2D** (no WebGL, no shader compile, no
+GPU context held), with a cyberpunk **material palette** carried over from the
+original orb project's theme — cyan `#5cc8ff` accent family, Oxanium display
+font — offered as a picker: **plasma / nebula / fire / electric / void**. Perf
+guards, per "performance is king": render loop **capped ~30fps**, **skipped
+while `document.hidden`**, and **`cancelAnimationFrame` on unmount** (the panel
+unmounts when the QAM closes, so the orb costs nothing when you're not looking at
+it — and Game Mode kills it during play). **`void`** is the low-motion fallback
+if the APU ever needs it. A Settings surface (provider/model/key, orb material,
+voice + auto-Game-Mode toggles, Game Mode / Full stop) ships in the same panel.
+
 **Alternatives.** Port the shader orb (rejected: perf); no orb at all (rejected:
 the orb *is* the brand/soul).
 
