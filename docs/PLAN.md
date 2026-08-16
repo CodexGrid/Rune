@@ -255,9 +255,12 @@ off.
   server, and cancels all work. Result: **0% CPU, 0 GPU, 0 model RAM.** The orb
   renders 0 frames (it already does when hidden). This is the normal
   gaming state.
-- **Auto-trigger.** Rune hooks Steam's **game-launch lifecycle** so Game Mode
-  engages automatically when a game starts and restores when you return to the
-  library — you never have to remember.
+- **Auto-trigger (chosen default: Game Mode / dormant).** Rune hooks Steam's
+  **game-launch lifecycle** so **Game Mode** engages automatically when a game
+  starts and restores when you return to the library — you never have to
+  remember. Game Mode (not Full stop) is the auto default because it's already
+  frame-for-frame invisible (0% CPU/GPU) yet gives an **instant re-summon**;
+  **Full stop** stays a manual one-tap for when you want literal zero.
 - **Full stop (literal zero).** For "*nothing at all*", a single toggle **unloads
   the plugin backend entirely** — no Rune process of any kind remains — and it
   re-arms from the Quick Access Menu in one tap. (Technical note to verify in

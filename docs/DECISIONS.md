@@ -187,7 +187,8 @@ worth of cost.
 2. **Game Mode + Full stop** — a one-tap control (auto-engaged on Steam
    game-launch) hard-kills every Rune process → 0% CPU / 0 GPU / 0 model RAM;
    **Full stop** unloads the plugin backend entirely for literal zero, re-armable
-   from the QAM in one tap.
+   from the QAM in one tap. **Chosen auto-default: Game Mode (dormant)** — instant
+   re-summon while still frame-for-frame invisible; Full stop is a manual option.
 
 **Consequences.** (+) Meets the "nothing during a game" bar; simple mental model;
 never competes with a game for CPU/GPU/RAM. (−) Cold-start cost on each summon
