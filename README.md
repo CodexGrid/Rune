@@ -9,7 +9,11 @@ A spiritual fork of the desktop *Hermes Orb*: same soul (a presence you talk to
 that can *do* things, with visible transparency), a completely new body built
 for constrained handheld hardware.
 
-> **Status: planning.** No code yet. The design lives in `docs/`.
+> **Status: early scaffold (Phase 0–1).** The design lives in `docs/`; a first,
+> **unbuilt/unverified** implementation (Decky plugin + pi-style agent core +
+> Claude provider) is in `main.py`, `py_modules/`, and `src/`. See
+> [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) for build steps and exactly what's
+> implemented vs stubbed.
 
 ## The idea in one breath
 

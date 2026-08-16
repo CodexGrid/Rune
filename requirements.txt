@@ -1,0 +1,6 @@
+# Backend (agent core) Python dependencies.
+# The Anthropic provider uses the official SDK (pure-Python; imported lazily so
+# idle footprint stays zero). Decky runs the backend offline/root and does not
+# pip-install at load — vendor this into py_modules/ at build time. See
+# docs/DEVELOPMENT.md.
+anthropic>=0.40.0

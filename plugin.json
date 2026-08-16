@@ -1,0 +1,11 @@
+{
+  "name": "Rune",
+  "author": "CodexGrid",
+  "flags": ["debug"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["assistant", "ai", "productivity"],
+    "description": "A featherweight, AI-agnostic handheld agent that lives inside SteamOS Big Picture. Summon an orb, talk or type, and let it operate the system.",
+    "image": "https://raw.githubusercontent.com/CodexGrid/Rune/main/assets/banner.png"
+  }
+}
