@@ -1,0 +1,38 @@
+# ---- Secrets (NEVER commit) ----
+.env
+.env.*
+secrets/
+*.key
+*.token
+config.local.*
+
+# ---- Python (Decky backend / agent core) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node / Decky frontend build ----
+node_modules/
+dist/
+.pnpm-store/
+*.tsbuildinfo
+
+# ---- Decky plugin packaging ----
+*.zip
+/backend/out/
+
+# ---- Model assets (downloaded on-device, not vendored) ----
+*.gguf
+*.onnx
+*.bin
+models/
+
+# ---- Misc ----
+*.log
+.DS_Store
+result
+result-*
